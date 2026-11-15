@@ -1,0 +1,79 @@
+# ==========================================================
+# Unreal Engine 5 .gitignore (Soporta subcarpetas de proyecto)
+# ==========================================================
+
+# Carpetas autogeneradas de Unreal Engine
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+**/Binaries/
+**/Build/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/Config/DefaultEditorPerProjectUserSettings.ini
+
+# Archivos compilados y temporales de Unreal
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+*.code-workspace
+.vsconfig
+
+# Visual Studio / Rider / IDEs
+.vs/
+.idea/
+.vscode/
+*.user
+*.aps
+*.ncb
+*.plg
+*.opt
+*.vbw
+*.tmp
+*.log
+
+# Archivos compilados de C++ / Binarios sueltos
+*.obj
+*.pdb
+*.ilk
+*.ipch
+*.iobj
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp_proj
+*.pch
+*.vspscc
+*.vssscc
+*.vsp
+*.vspx
+*.psess
+*.ded
+
+# Crashes y volcados de memoria
+CrashReportClient/
+*.dmp
+*.mdmp
+
+# Sistema Operativo (Windows / macOS)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
